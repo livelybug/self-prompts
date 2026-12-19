@@ -34,6 +34,7 @@ Stating clearly the behavior and outcome before and after the change.
 2. Analyse and identify the Key Changes. Mark the lines to be changed; and where to add new lines/functions.
     * New functions: full file path + functions — purpose
     * Modified functions: full file path + functions — what was changed
+3. If the Key Changes can be chained, show how they are chained to implement the task.
 
 ## Verification
 - What command to run / where to click manually, and what error/correct result to expect.
